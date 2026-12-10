@@ -11,7 +11,7 @@ class Solution {
             }else{
                 int tmp=nums[h];
                 nums[h--]=nums[m];
-                nums[m++]=tmp;
+                nums[m]=tmp;
             }
         }
     }
